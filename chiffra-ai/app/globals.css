@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: #07040d;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  overflow: hidden;
+}
+
+body {
+  overflow: hidden;
+}
+
+/* =========================================
+   IMAGES
+========================================= */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.45);
+}
+
+/* =========================================
+   SPLASH SCREEN
+========================================= */
+
+.splash-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+
+  background: radial-gradient(
+    circle at center,
+    #3b176b 0%,
+    #160923 45%,
+    #07040d 100%
+  );
+}
+
+.splash-screen::before {
+  content: "";
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  background: #8b5cf6;
+
+  filter: blur(180px);
+
+  opacity: 0.25;
+
+  animation: pulseGlow 6s infinite alternate;
+}
+
+@keyframes pulseGlow {
+  from {
+    transform: scale(0.8);
+    opacity: 0.15;
+  }
+
+  to {
+    transform: scale(1.2);
+    opacity: 0.35;
+  }
+}
+
+/* =========================================
+   WATERMARK
+========================================= */
+
+.watermark {
+  position: absolute;
+  width: 90%;
+  opacity: 0.018;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* =========================================
+   BRAND TITLE
+========================================= */
+
+.brand-title {
+  margin-top: 18px;
+  color: white;
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: 7px;
+  text-transform: uppercase;
+  text-align: center;
+  z-index: 2;
+}
+
+.brand-title span {
+  color: #a6e22e;
+}
+
+/* =========================================
+   PURPLE GLOW LINE
+========================================= */
+
+.glow-line {
+  width: 130px;
+  height: 3px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  border-radius: 50px;
+
+  background: #8b5cf6;
+
+  box-shadow:
+    0 0 10px #8b5cf6,
+    0 0 22px #8b5cf6,
+    0 0 40px #8b5cf6;
+
+  z-index: 2;
+}
+
+/* =========================================
+   TYPEWRITER
+========================================= */
+
+.hero-text {
+  text-align: center;
+  z-index: 2;
+}
+
+.line1 {
+  margin: 0;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.line2 {
+  margin-top: 12px;
+  color: #a6e22e;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+}
+
+.cursor {
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+  .brand-title {
+    font-size: 1.7rem;
+    letter-spacing: 4px;
+  }
+
+  .line1,
+  .line2 {
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+  }
+}
