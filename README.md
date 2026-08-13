@@ -1,11 +1,3 @@
-# CHIFFRA AI
+# CHIFFRA-AI-BOLT
 
-Official Repository of CHIFFRA AI
-
-## Slogan
-
-Decode Your Numbers, Grow Your Revenue
-
-## Status
-
-Project Started 🚀
+[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-senmvjy2)
